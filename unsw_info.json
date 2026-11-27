@@ -1,0 +1,32 @@
+{
+ "train_raw": 175341,
+ "test_raw": 82332,
+ "train_dedup": 107740,
+ "test_dedup_within": 55945,
+ "test_rows_also_in_train_removed": 940,
+ "test_dedup_final": 55005,
+ "train_dedup_classes": {
+  "Normal": 51890,
+  "Exploits": 19844,
+  "Fuzzers": 16150,
+  "Reconnaissance": 7522,
+  "Generic": 4181,
+  "DoS": 3806,
+  "Analysis": 1594,
+  "Backdoor": 1535,
+  "Shellcode": 1091,
+  "Worms": 127
+ },
+ "test_dedup_classes": {
+  "Normal": 33832,
+  "Exploits": 7590,
+  "Fuzzers": 4810,
+  "Generic": 3418,
+  "Reconnaissance": 2469,
+  "DoS": 1694,
+  "Analysis": 438,
+  "Shellcode": 365,
+  "Backdoor": 345,
+  "Worms": 44
+ }
+}

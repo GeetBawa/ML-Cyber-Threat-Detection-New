@@ -1,0 +1,7 @@
+model,CIC->CIC (in-domain),CIC->UNSW (cross),UNSW->UNSW (in-domain),UNSW->CIC (cross)
+GaussianNB,0.8067,0.5611,0.6605,0.6415
+LogReg,0.9123,0.526,0.7278,0.6826
+DecisionTree,0.9887,0.5357,0.8485,0.4125
+RandomForest,0.9951,0.5652,0.9431,0.3459
+HistGB,0.9992,0.6593,0.9588,0.384
+MLP,0.9987,0.5954,0.9426,0.5461

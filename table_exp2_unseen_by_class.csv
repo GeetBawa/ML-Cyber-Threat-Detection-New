@@ -1,0 +1,9 @@
+level,GaussianNB,LogReg,DecisionTree,RandomForest,HistGB,MLP
+BENIGN,0.2006,0.0048,0.0014,0.0006,0.0007,0.0018
+Bot,0.0,0.0,0.0,0.0,0.0,0.0
+DDoS,0.627,0.6514,0.8158,0.628,0.6335,0.5936
+Infiltration,0.0952,0.0,0.0952,0.0,0.0,0.0
+PortScan,0.0009,0.0188,0.0105,0.0014,0.0064,0.0092
+Web Attack - Brute Force,0.0278,0.0,0.0833,0.0,0.0,0.0
+Web Attack - Sql Injection,0.5,0.0833,0.6667,0.1667,0.25,0.25
+Web Attack - XSS,0.0833,0.0278,0.1111,0.0,0.1111,0.0278
